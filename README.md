@@ -1,24 +1,38 @@
-
 # Profile Card
 
-This is my first HTML and CSS project.
+A responsive personal profile card built with HTML and CSS. This was created as a beginner front-end project to practise page structure, layout and styling.
 
 ## Features
-- Personal profile card UI
-- Hover effects
-- Responsive centered layout
 
-## Technologies Used
-- HTML
-- CSS
+- Centered profile-card layout
+- Initial-based avatar
+- Education and specialization details
+- Email and GitHub links
+- Responsive sizing for smaller screens
+- Hover and keyboard-friendly link styling
 
-## What I Learned
-- Basic HTML structure
-- CSS styling and layout
-- Flexbox for centering
-- Hover effects
+## Built with
 
-## Future Improvements
-- Add social media icons
-- Improve UI design
-- Make it responsive for mobile
+- HTML5
+- CSS3
+
+## Run locally
+
+1. Clone or download this repository.
+2. Open the project folder.
+3. Open `index.html` in a modern browser.
+
+No additional packages or build tools are required.
+
+## Project files
+
+```text
+Profile-Card/
+├── index.html
+├── style.css
+└── README.md
+```
+
+## Learning outcomes
+
+Practising semantic HTML, CSS box model, Flexbox/Grid alignment, responsive sizing, typography and link states.
